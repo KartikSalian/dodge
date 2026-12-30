@@ -4,6 +4,10 @@
 
 A browser for Windows with separate Spaces for each part of your life, a job tracker that fills itself in, and a room of its own for your AI.
 
+**[Download Dodge for Windows](https://github.com/KartikSalian/dodge/releases/latest/download/Dodge.Setup.exe)** (about 100 MB, Windows 10 or 11, 64-bit)
+
+It needs nothing else, and no administrator. Windows does not know Dodge yet and warns you: choose *More info*, then *Run anyway*.
+
 ![The start page shows your next interview](images/start.jpg)
 
 ## What it does
@@ -19,23 +23,30 @@ A browser for Windows with separate Spaces for each part of your life, a job tra
 
 ![The quick bar](images/quick-bar.jpg)
 
-## Six looks, dark and light
+## Looks, dark and light
 
-![Six themes](images/themes.jpg)
+![Themes](images/themes.jpg)
 
 ## Your data
 
-It stays on your PC. Dodge has no account and no server. Before anything is read, imported or tracked, it says what and asks.
+It stays on your PC. Dodge has no account and no server of its own. Before anything is read, imported or tracked, it says what and asks.
+
+Two things it asks for by itself: this page, for a newer Dodge, a few times a day; and Google Safe Browsing, for its list of dangerous websites. When a page you open looks like one on that list, part of a scrambled form of its address goes to Google to make sure. That protection is not perfect: it can miss a dangerous site, or warn about a safe one.
+
+## Updates
+
+Dodge keeps itself up to date. It fetches a newer version in the background, checks its signature, and uses it from the next start. If a new version does not start, the one before comes back.
 
 ## How it is built
 
-- The interface is a **Firefox extension** in plain JavaScript, without a framework.
-- **Dodge.exe** is a small **Rust** program: it installs and updates itself, starts the browser, and speaks the Model Context Protocol and WebDriver BiDi for the AI Space.
+- The engine is **Mozilla's open source code** (Gecko, from Firefox), built with Dodge's name. The source and every change: [dodge-engine](https://github.com/KartikSalian/dodge-engine).
+- The interface is an **extension** in plain JavaScript, without a framework, and a small part inside the engine.
+- **Dodge.exe** is a small **Rust** program: it installs and updates Dodge, opens the browser, and speaks the Model Context Protocol and WebDriver BiDi for the AI Space.
 - The rules for the AI are enforced in that program and in the browser's network layer, outside the page and outside the AI.
-- Automated tests cover the logic in JavaScript and Rust; the main flows are checked in a real browser.
+- Every version is set up, used, updated and broken on purpose on a clean Windows before it comes out.
 
 ## Status
 
-An early version. It still needs Firefox on the PC; a version with its own engine is in the works. The source code is private. For a closer look, for example for an application, write to me through [my profile](https://github.com/KartikSalian).
+An early version, made by one person. Use it to try it out, not for banking or as the only place for your passwords. The source code of Dodge's own part is private; for a closer look, for example for an application, write to me through [my profile](https://github.com/KartikSalian).
 
 © 2026 Kartik Salian. All rights reserved. See [LICENSE.md](LICENSE.md). Not connected with Mozilla, or with the car brand of the same name.
