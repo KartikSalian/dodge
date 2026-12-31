@@ -16,6 +16,7 @@ It needs nothing else, and no administrator. Windows does not know Dodge yet and
 - **Quick bar.** Ctrl+Space finds a tab or bookmark, opens a site or runs a command.
 - **Job tracker.** Notices when you apply on LinkedIn or Indeed, spots the interview in the email you open, reminds you and joins the call. Off until you allow it, site by site.
 - **AI Space.** A separate window without your logins that Claude or another AI can use while you watch. It asks before it buys, sends or deletes, and cannot reach passwords, files or your home network.
+- **Ad blocker.** Built in and on from the start: ads and trackers are stopped before they load, on YouTube too. One switch turns it off for a site. It can also jump over sponsors, and over the talking in music videos, where viewers have marked them (with data from [SponsorBlock](https://sponsor.ajay.app)).
 - **Light.** Tabs you leave go to sleep and give their memory back.
 - **Also**: split view, reader, focus timer, rules per site, import from Chrome, Edge, Brave, Opera and Vivaldi.
 
@@ -31,7 +32,11 @@ It needs nothing else, and no administrator. Windows does not know Dodge yet and
 
 It stays on your PC. Dodge has no account and no server of its own. Before anything is read, imported or tracked, it says what and asks.
 
-Two things it asks for by itself: this page, for a newer Dodge, a few times a day; and Google Safe Browsing, for its list of dangerous websites. When a page you open looks like one on that list, part of a scrambled form of its address goes to Google to make sure. That protection is not perfect: it can miss a dangerous site, or warn about a safe one.
+Three things it asks for by itself: this page, for a newer Dodge, a few times a day; easylist.to, for the ad blocker's lists, every few days; and Google Safe Browsing, for its list of dangerous websites. When a page you open looks like one on that list, part of a scrambled form of its address goes to Google to make sure. That protection is not perfect: it can miss a dangerous site, or warn about a safe one.
+
+The ad blocker works on your PC and tells nobody which pages you open. YouTube changes often, so an ad can slip through there until the next update.
+
+Skipping parts of YouTube videos is off until you switch it on. Then Dodge asks SponsorBlock about each video, with four characters of its scrambled name, so it cannot tell which video it is.
 
 ## Updates
 
