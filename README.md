@@ -17,6 +17,8 @@ It needs nothing else, and no administrator. Windows does not know Dodge yet and
 - **Job tracker.** Notices when you apply on LinkedIn or Indeed, spots the interview in the email you open, reminds you and joins the call. Off until you allow it, site by site.
 - **AI Space.** A separate window without your logins that Claude or another AI can use while you watch. It asks before it buys, sends or deletes, and cannot reach passwords, files or your home network.
 - **Ad blocker.** Built in and on from the start: ads and trackers are stopped before they load, on YouTube too. One switch turns it off for a site. It can also jump over sponsors, and over the talking in music videos, where viewers have marked them (with data from [SponsorBlock](https://sponsor.ajay.app)).
+- **No to cookie pop-ups.** Dodge presses “reject” for you, never “accept”, and you can turn it off for one site.
+- **Small things.** The volume of each tab from 0 to 300%, YouTube without Shorts, what each tab costs in RAM when you point at it, and a count of what Dodge has saved you.
 - **Light.** Tabs you leave go to sleep and give their memory back.
 - **Also**: split view, reader, focus timer, rules per site, import from Chrome, Edge, Brave, Opera and Vivaldi.
 
